@@ -19,7 +19,7 @@ namespace HotelManagement.HttpApi.Host.Controllers
             backgroundAppService = BackgroundAppService;
         }
         [Authorize(Roles = "Admin")]
-        [HttpPut("system/update")]
+        [HttpPut("system/reservation/update")]
         public async Task<IActionResult> UpdateAsync()
         {
             var result = await backgroundAppService.ReservationBackgroundUpdate();

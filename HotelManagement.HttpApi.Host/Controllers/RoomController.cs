@@ -15,7 +15,7 @@ namespace HotelManagement.HttpApi.Host.Controllers
         public RoomController(IRoomAppService roomApp) { roomAppService = roomApp; }
 
         [Authorize(Roles ="HotelOwner")]
-        [HttpPut("hotels/{Id}/create-room")]
+        [HttpPost("hotels/{Id}/create-room")]
         public async Task<IActionResult> CreateAsync(CreateRoomDto dto,Guid Id)
         {
             var result = await roomAppService.CreateAsync(dto,Id);

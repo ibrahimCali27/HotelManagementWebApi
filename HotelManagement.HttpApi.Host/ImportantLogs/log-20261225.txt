@@ -27,3 +27,6 @@
 2026-12-25 10:38:07.039 +03:00 [WRN] Ceza kesildi. ReservationId: "e8f404c7-dd40-4aba-d70f-08df625315eb", RoomPrice: 3.00
 2026-12-25 10:38:07.071 +03:00 [WRN] Rezervasyon ücreti iade edildi. ReservationId: "e8f404c7-dd40-4aba-d70f-08df625315eb", RoomPrice: 50.00
 2026-12-25 10:38:07.073 +03:00 [WRN] Rezervasyon iptal edildi. Reservation: HotelManagement.Application.Contracts.DTOs.ReservationDto
+2026-12-25 13:38:51.159 +03:00 [WRN] Bakiye eklendi. transactionId: "e457fea0-327e-4d2f-0bc0-08df627343fd", Price: 500
+2026-12-25 13:41:08.029 +03:00 [WRN] Rezervasyon ödendi. ReservationId: "b6b8d8b0-fb5f-4dbb-11b5-08df62739573", RoomPrice: 250.00
+2026-12-25 13:41:08.033 +03:00 [INF] Rezervasyon oluşturuldu. Reservation: HotelManagement.Application.Contracts.DTOs.CreateReservationDto
