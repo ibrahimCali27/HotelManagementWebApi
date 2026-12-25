@@ -1,0 +1,30 @@
+﻿{
+
+  "Hotel.Error:10001": "Bu kullanıcı zaten vardır.",
+  "Hotel.Error:10002": "Bu kullanıcı yoktur",
+  "Hotel.Error:10003": "Güncellenecek bilgi yoktur.",
+  "Hotel.Error:10004": "Kullanıcı giriş yapmalıdır.",
+  "Hotel.Error:10005": "Bakiyeniz negatif olmamalıdır.",
+  "Hotel.Error:10006": "Yanlış email ya da şifre.",
+  "Hotel.Error:10007": "Lütfen gerekli bilgileri giriniz.",
+
+  "Hotel.Error:20001": "Bu kullanıcı,bu hotelin sahibi değildir.",
+  "Hotel.Error:20002": "Hotel buluamamıştır.",
+  "Hotel.Error:20003": "Bu hotel şu anda zaten var.",
+  "Hotel.Error:20004": "Bu hotel güncellenememiştir.",
+
+  "Hotel.Error:30001": "Oda bulunamadı",
+  "Hotel.Error:30002": "Oda şu anda zaten var.",
+  "Hotel.Error:30003": "Oda önceden silindi.",
+  "Hotel.Error:30004": "Bu oda güncellenememiştir.",
+
+  "Hotel.Error:40001": "Bu rezervasyon bulunamamaktadır.",
+  "Hotel.Error:40002": "Rezervasyon tarihleri hatalıdır.",
+  "Hotel.Error:40003": "Rezervasyon güncellenemiyor.",
+  "Hotel.Error:40004": "Rezervasyon tarihleri çakışıyor.",
+  "Hotel.Error:40005": "Bu rezervasyon zaten vardır.",
+  "Hotel.Error:40006": "Rezervasyon çoktan silindi.",
+  "Hotel.Error:40007": "Rezervasyon oluşturulamıyor.",
+  "Hotel.Error:50001": "Yetersiz bakiye."
+
+}

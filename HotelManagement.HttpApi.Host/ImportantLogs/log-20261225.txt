@@ -1,0 +1,29 @@
+2026-12-25 00:29:27.736 +03:00 [WRN] Bakiye eklendi. transactionId: "a0e62528-f072-4600-81a8-08df6204fd2f", Price: 120
+2026-12-25 00:29:37.230 +03:00 [WRN] Bakiye eklendi. transactionId: "aca84c82-3d8e-4014-81a9-08df6204fd2f", Price: 10
+2026-12-25 00:30:55.918 +03:00 [WRN] Bakiye eklendi. transactionId: "f10a7776-83b1-4752-81aa-08df6204fd2f", Price: 10
+2026-12-25 09:48:30.310 +03:00 [WRN] Rezervasyon ödendi. ReservationId: "e8f404c7-dd40-4aba-d70f-08df625315eb", RoomPrice: 50.00
+2026-12-25 09:48:30.325 +03:00 [INF] Rezervasyon oluşturuldu. Reservation: HotelManagement.Application.Contracts.DTOs.CreateReservationDto
+2026-12-25 09:48:37.770 +03:00 [WRN] Rezervasyon ödendi. ReservationId: "4541b7de-9196-4762-d710-08df625315eb", RoomPrice: 50.00
+2026-12-25 09:48:37.772 +03:00 [INF] Rezervasyon oluşturuldu. Reservation: HotelManagement.Application.Contracts.DTOs.CreateReservationDto
+2026-12-25 10:11:34.219 +03:00 [WRN] Bakiye eklendi. transactionId: "311c2c99-bdfe-45f5-15ef-08df62564f01", Price: 1000
+2026-12-25 10:12:17.004 +03:00 [WRN] Bakiye eklendi. transactionId: "e962354b-6f3e-4611-15f0-08df62564f01", Price: 10
+2026-12-25 10:12:26.636 +03:00 [WRN] Bakiye eklendi. transactionId: "269cbe54-5e26-4341-15f1-08df62564f01", Price: 100
+2026-12-25 10:12:42.646 +03:00 [WRN] Bakiye eklendi. transactionId: "2b0f6f80-12b1-411a-15f2-08df62564f01", Price: 10
+2026-12-25 10:13:35.359 +03:00 [WRN] Bakiye eklendi. transactionId: "88c3db36-86a1-4069-15f3-08df62564f01", Price: 10
+2026-12-25 10:13:37.502 +03:00 [WRN] Bakiye eklendi. transactionId: "f1c532fc-d9d5-4a7e-15f4-08df62564f01", Price: 10
+2026-12-25 10:14:09.953 +03:00 [WRN] Bakiye eklendi. transactionId: "2102faec-2b2f-499c-15f5-08df62564f01", Price: 10
+2026-12-25 10:14:34.319 +03:00 [WRN] Bakiye eklendi. transactionId: "1275baf9-f784-408a-15f6-08df62564f01", Price: 10
+2026-12-25 10:14:40.509 +03:00 [WRN] Bakiye eklendi. transactionId: "0a661906-c222-45c0-15f7-08df62564f01", Price: 10
+2026-12-25 10:14:40.990 +03:00 [WRN] Bakiye eklendi. transactionId: "fa13a480-3e30-4da8-15f8-08df62564f01", Price: 10
+2026-12-25 10:14:41.191 +03:00 [WRN] Bakiye eklendi. transactionId: "c0189b4e-370e-4945-15f9-08df62564f01", Price: 10
+2026-12-25 10:15:04.960 +03:00 [WRN] Bakiye eklendi. transactionId: "1aa0c8d0-356f-4176-b9be-08df6256cc99", Price: 10
+2026-12-25 10:15:49.103 +03:00 [WRN] Bakiye eklendi. transactionId: "3c8d7c49-6ac1-4c63-b9bf-08df6256cc99", Price: 10
+2026-12-25 10:15:57.887 +03:00 [WRN] Bakiye eklendi. transactionId: "764f09f6-3cb1-4dd7-b9c0-08df6256cc99", Price: 10
+2026-12-25 10:16:11.817 +03:00 [WRN] Bakiye eklendi. transactionId: "696c38c7-851d-430e-b9c1-08df6256cc99", Price: 1000
+2026-12-25 10:16:50.685 +03:00 [WRN] Rezervasyon ödendi. ReservationId: "d7d16fdc-674b-4bca-f42f-08df62570b87", RoomPrice: 50.00
+2026-12-25 10:16:50.688 +03:00 [INF] Rezervasyon oluşturuldu. Reservation: HotelManagement.Application.Contracts.DTOs.CreateReservationDto
+2026-12-25 10:19:35.573 +03:00 [WRN] Rezervasyon ödendi. ReservationId: "f153caef-40ec-447b-b9f4-08df62576db2", RoomPrice: 50.00
+2026-12-25 10:19:35.587 +03:00 [INF] Rezervasyon oluşturuldu. Reservation: HotelManagement.Application.Contracts.DTOs.CreateReservationDto
+2026-12-25 10:38:07.039 +03:00 [WRN] Ceza kesildi. ReservationId: "e8f404c7-dd40-4aba-d70f-08df625315eb", RoomPrice: 3.00
+2026-12-25 10:38:07.071 +03:00 [WRN] Rezervasyon ücreti iade edildi. ReservationId: "e8f404c7-dd40-4aba-d70f-08df625315eb", RoomPrice: 50.00
+2026-12-25 10:38:07.073 +03:00 [WRN] Rezervasyon iptal edildi. Reservation: HotelManagement.Application.Contracts.DTOs.ReservationDto

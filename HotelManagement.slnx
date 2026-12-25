@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="HotelManagement.Application.Contracts/HotelManagement.Application.Contracts.csproj" />
+  <Project Path="HotelManagement.Application/HotelManagement.Application.csproj" />
+  <Project Path="HotelManagement.Domain.Shared/HotelManagement.Domain.Shared.csproj" />
+  <Project Path="HotelManagement.Domain/HotelManagement.Domain.csproj" />
+  <Project Path="HotelManagement.EntityFrameworkCore/HotelManagement.EntityFrameworkCore.csproj" />
+  <Project Path="HotelManagement.HttpApi.Host/HotelManagement.HttpApi.Host.csproj" />
+</Solution>
